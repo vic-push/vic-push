@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I’m Victor Soriano 👋  
 
-<!--
-**vic-push/vic-push** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Biomedical Engineer | MSc Software Engineering (candidate)  
+💻 Interested in Digital Health, Fullstack Development & Biomedical Signal Processing  
+🌍 Based in Basel, Switzerland  
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Python, JavaScript, TypeScript, SQL  
+- React, ReactNative, Node.js, AndroidStudio  
+- Signal Processing, Data Analysis  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- 💻 medical-specialist-app
+
+📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/tu-url)  
